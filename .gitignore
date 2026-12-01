@@ -1,0 +1,7 @@
+# Environnement virtuel : ne se versionne jamais (il se recrée avec requirements.txt)
+env/
+# Cache Python
+__pycache__/
+# Secrets
+.env
+!.env.example
